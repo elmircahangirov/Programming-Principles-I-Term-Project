@@ -1,0 +1,4 @@
+*.o
+employee_manager
+employees.txt
+.DS_Store
